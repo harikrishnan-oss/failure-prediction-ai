@@ -711,7 +711,7 @@ with tab_input:
 
                     r_resp = requests.post(
                         f"{API}/api/projects/{pid}/risk-assessment",
-                        timeout=30
+                        timeout=120
                     )
 
                 # STEP 3: SWOT ANALYSIS
